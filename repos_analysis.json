@@ -4,12 +4,12 @@
     "description": "Th\u01b0 vi\u1ec7n s\u00e1ch c\u1ee7a X\u00f3m - Free & Public \ud83d\ude0e",
     "url": "https://github.com/tunguyenn99/thu_vien_cua_xom_data",
     "language": "N/A",
-    "stars": 402,
-    "forks": 107,
+    "stars": 409,
+    "forks": 108,
     "is_fork": false,
     "is_private": false,
     "created_at": "2025-07-25",
-    "updated_at": "2026-11-23",
+    "updated_at": "2026-11-30",
     "topics": [
       "community-contribution"
     ],
@@ -31,12 +31,12 @@
     "description": "If I had to start over from scratch",
     "url": "https://github.com/tunguyenn99/data-road-map-by-roles",
     "language": "N/A",
-    "stars": 208,
+    "stars": 209,
     "forks": 28,
     "is_fork": false,
     "is_private": false,
     "created_at": "2026-06-25",
-    "updated_at": "2026-11-25",
+    "updated_at": "2026-11-30",
     "topics": [],
     "has_readme": true,
     "readme_lines": 271,
@@ -245,6 +245,35 @@
     ]
   },
   {
+    "name": "how-to-use-python-faker",
+    "description": "An introduction to Faker in Python",
+    "url": "https://github.com/tunguyenn99/how-to-use-python-faker",
+    "language": "Python",
+    "stars": 17,
+    "forks": 3,
+    "is_fork": false,
+    "is_private": false,
+    "created_at": "2025-10-06",
+    "updated_at": "2026-11-30",
+    "topics": [
+      "community-contribution"
+    ],
+    "has_readme": true,
+    "readme_lines": 209,
+    "readme_excerpt": "# Faker cho Project H\u1ecdc T\u1eadp \u2013 T\u1ea1o D\u1eef Li\u1ec7u Gi\u1ea3 L\u1eadp (Synthetic Data)\n\n> README n\u00e0y gi\u00fap b\u1ea1n t\u1ea1o nhanh d\u1eef li\u1ec7u \u201cgi\u1ed1ng th\u1eadt\u201d \u0111\u1ec3 l\u00e0m project \u1edf tr\u01b0\u1eddng/lab m\u00e0 **kh\u00f4ng c\u1ea7n \u0111\u1ee5ng t\u1edbi d\u1eef li\u1ec7u nh\u1ea1y c\u1ea3m** (\u0111\u01a1n h\u00e0ng, kh\u00e1ch h\u00e0ng\u2026).\n> Tham kh\u1ea3o docs ch\u00ednh th\u1ee9c (locale Vi\u1ec7t Nam): [https://faker.readthedocs.io/en/master/locales/vi_VN.html](https://faker.readthedocs.io/en/master/locales/vi_VN.html)\n\n---\n\n## 1) Faker l\u00e0 g\u00ec?\n\n**Faker** l\u00e0 th\u01b0 vi\u1ec7n Python d\u00f9ng \u0111\u1ec3 **t\u1ea1o d\u1eef li\u1ec7u ng\u1eabu nhi\u00ean nh\u01b0ng c\u00f3 c\u1ea5u tr\u00fac gi\u1ed1ng th\u1eadt*",
+    "techstack": [
+      "Airflow",
+      "CSV",
+      "Faker",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "SQL",
+      "dbt",
+      "uv"
+    ]
+  },
+  {
     "name": "a-simple-t2s-flow",
     "description": "A simple flow text-2-sql",
     "url": "https://github.com/tunguyenn99/a-simple-t2s-flow",
@@ -297,35 +326,6 @@
       "Metabase",
       "Python",
       "Redis"
-    ]
-  },
-  {
-    "name": "how-to-use-python-faker",
-    "description": "An introduction to Faker in Python",
-    "url": "https://github.com/tunguyenn99/how-to-use-python-faker",
-    "language": "Python",
-    "stars": 16,
-    "forks": 3,
-    "is_fork": false,
-    "is_private": false,
-    "created_at": "2025-10-06",
-    "updated_at": "2026-09-05",
-    "topics": [
-      "community-contribution"
-    ],
-    "has_readme": true,
-    "readme_lines": 209,
-    "readme_excerpt": "# Faker cho Project H\u1ecdc T\u1eadp \u2013 T\u1ea1o D\u1eef Li\u1ec7u Gi\u1ea3 L\u1eadp (Synthetic Data)\n\n> README n\u00e0y gi\u00fap b\u1ea1n t\u1ea1o nhanh d\u1eef li\u1ec7u \u201cgi\u1ed1ng th\u1eadt\u201d \u0111\u1ec3 l\u00e0m project \u1edf tr\u01b0\u1eddng/lab m\u00e0 **kh\u00f4ng c\u1ea7n \u0111\u1ee5ng t\u1edbi d\u1eef li\u1ec7u nh\u1ea1y c\u1ea3m** (\u0111\u01a1n h\u00e0ng, kh\u00e1ch h\u00e0ng\u2026).\n> Tham kh\u1ea3o docs ch\u00ednh th\u1ee9c (locale Vi\u1ec7t Nam): [https://faker.readthedocs.io/en/master/locales/vi_VN.html](https://faker.readthedocs.io/en/master/locales/vi_VN.html)\n\n---\n\n## 1) Faker l\u00e0 g\u00ec?\n\n**Faker** l\u00e0 th\u01b0 vi\u1ec7n Python d\u00f9ng \u0111\u1ec3 **t\u1ea1o d\u1eef li\u1ec7u ng\u1eabu nhi\u00ean nh\u01b0ng c\u00f3 c\u1ea5u tr\u00fac gi\u1ed1ng th\u1eadt*",
-    "techstack": [
-      "Airflow",
-      "CSV",
-      "Faker",
-      "Pandas",
-      "Power BI",
-      "Python",
-      "SQL",
-      "dbt",
-      "uv"
     ]
   },
   {
